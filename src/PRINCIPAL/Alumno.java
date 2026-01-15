@@ -13,5 +13,9 @@ public class Alumno {
 		this.dni = dni;
 		
 	}
+	
+	public String toString () {
+		return "Alumno nombre =" + nombre + ", apellido =" + apellido + ", dni = " +dni; 
+	}
 
 }
