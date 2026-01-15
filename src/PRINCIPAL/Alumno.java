@@ -22,5 +22,7 @@ public class Alumno {
 	public  Alumno () {
 		this.nombre = "sin nombre";
 	}
+	
+
 
 }
