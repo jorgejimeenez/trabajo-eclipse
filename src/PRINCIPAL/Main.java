@@ -8,5 +8,7 @@ public class Main {
 		Alumno alumno1 = new Alumno ("Pedro" , "Martinez" , "56478973J");
 		System.out.println(alumno1);
 	}
+	
+	
 
 }
